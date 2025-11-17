@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Pen",
+    "price": 10,
+    "tax": 5
+  },
+  {
+    "name": "Pencil",
+    "price": 5,
+    "tax": 0
+  },
+  {
+    "name": "Notebook",
+    "price": 50,
+    "tax": 12
+  },
+  {
+    "name": "Eraser",
+    "price": 3,
+    "tax": 0
+  },
+  {
+    "name": "Sharpener",
+    "price": 7,
+    "tax": 0
+  },
+  {
+    "name": "Scale",
+    "price": 15,
+    "tax": 5
+  },
+  {
+    "name": "Marker",
+    "price": 25,
+    "tax": 12
+  },
+  {
+    "name": "Glue",
+    "price": 20,
+    "tax": 5
+  }
+]
